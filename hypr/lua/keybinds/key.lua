@@ -1,0 +1,10 @@
+-- ============================================================
+-- Variable definitions stub
+--
+-- Hyprland's .conf format supported $variable expansion.
+-- In Lua, there is no equivalent: binds must embed the full
+-- modifier string (e.g. "SUPER + SHIFT") directly.
+--
+-- This file exists for reference only. Consumer bind files
+-- use raw modifier names in their hl.bind() strings.
+-- ============================================================

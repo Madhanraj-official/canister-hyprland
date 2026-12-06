@@ -41,15 +41,8 @@ config({
 
         special_fallthrough = false,
         off_window_axis_events = 1,
-    },
-})
 
--- ============================================================
--- Touchpad Settings
--- ============================================================
-
-config({
-    input = {
+        -- Touchpad
         touchpad = {
             disable_while_typing = true,
             natural_scroll = true,
@@ -63,40 +56,26 @@ config({
             drag_lock = false,
             tap_and_drag = true,
         },
-    },
-})
 
--- ============================================================
--- Touchdevice Settings
--- ============================================================
-
-config({
-    input = {
+        -- Touchdevice
         touchdevice = {
             transform = 0,
             output = "auto",
             enabled = true,
         },
-    },
-})
 
--- ============================================================
--- Tablet Settings
--- ============================================================
-
-config({
-    input = {
+        -- Tablet
         tablet = {
             transform = 0,
             output = "auto",
 
             region_position = {0, 0},
-            region_size = {1, 1},
+            region_size = {1.0, 1.0},
 
             relative_input = false,
             left_handed = false,
 
-            active_area_size = {1, 1},
+            active_area_size = {1.0, 1.0},
             active_area_position = {0, 0},
         },
     },
@@ -120,31 +99,4 @@ device({
     name = "*",
     sensitivity = 1,
     scroll_factor = 1.0,
-})
-    input = {
-        tablet = {
-            transform = 0,
-            output = "empty",
-            region_position = {0, 0},
-            region_size = {0, 0},
-            relative_input = false,
-            left_handed = false,
-            active_area_size = {0, 0},
-            active_area_position = {0, 0},
-        },
-    },
-})
-
--- Specific configuration for epic-mouse-v1
-device({
-    name = "epic-mouse-v1",
-    sensitivity = 1,
-    scroll_factor = 5.0,
-})
-
--- General settings for other devices
-device({
-    name = "*",
-    sensitivity = 1,
-    scroll_factor = 5.0,
 })
